@@ -1,9 +1,26 @@
 import { render, screen } from "@testing-library/react";
 import Contact from "../../Components/Pages/Contact"
-import { it, describe, expect } from "vitest";
+import { it, describe, expect /*, beforeAll, beforeEach, afterAll, afterEach */ } from "vitest";
 
 
 describe("Contact Us page test cases", () => {
+
+    // beforeAll(() => {
+    //     console.log(beforeAll);
+    // })
+
+    // beforeEach(() => {
+    //     console.log(beforeAll);
+    // })
+
+    // afterAll(() => {
+    //     console.log(beforeAll);
+    // })
+
+    // afterEach(() => {
+    //     console.log(beforeAll);
+    // })
+
     it("should load contact us page component", () => {
 
         render(<Contact />);

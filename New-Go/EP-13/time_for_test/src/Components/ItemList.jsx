@@ -1,7 +1,7 @@
 import { RESTUARANT_DISH_IMAGE_URL } from "../Utils/API_KEYS";
 import useHandleAddItem from "../Utils/useHandleAddItem";
 
-const ItemList = ({accordion}) => {
+const ItemList = ({ accordion }) => {
 
     const handleAddItem = useHandleAddItem();
 
@@ -18,7 +18,7 @@ const ItemList = ({accordion}) => {
 
                 {/* rendering the li of dishes in the current itemcard of the ul */ }
                 return (
-                    <li key={info?.id} className="py-6 flex justify-between items-start gap-6">
+                    <li data-testid="foodItems" key={info?.id} className="py-6 flex justify-between items-start gap-6">
                         {/* left side info of the dish of the li with vegclassifier , name , price , rating and description */}
                         <div className="flex-1 pr-2">
                             <div className="mb-1.5 flex items-center">

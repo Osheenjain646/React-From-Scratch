@@ -14,6 +14,7 @@ const Restuarant_Search = ({ restuarantData, setFilteredRestuarantData }) => {
             <div className=" flex justify-center w-2/5 mx-auto my-5 gap-4 whitespace-nowrap">
                 <input
                     type="text"
+                    data-testid = "searchInput"
                     className="px-0.5 border border-black rounded-md outline-none focus-visible:ring-1 focus-visible:ring-black shadow-sm shadow-gray-400"
                     placeholder="Search for restuarant..."
                     value={searchQuery}
@@ -35,7 +36,7 @@ const Restuarant_Search = ({ restuarantData, setFilteredRestuarantData }) => {
                     }}
                 >
                     <span className="filter-icon">⭐</span>
-                    {filterBtn ? "Top Rated (4.5+) ✕" : "Top Rated Restaurants"}
+                    {filterBtn ? "Top Rated (4.5+) ✕" : "Top Rated Restuarants"}
                 </button>
                 <div>
                     <label htmlFor="username">Username : </label>

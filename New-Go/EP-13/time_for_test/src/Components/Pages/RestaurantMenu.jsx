@@ -8,7 +8,7 @@ import RestaurantMenuAccordian from "../RestaurantMenuAccordian";
 const RestaurantMenu = () => {
 
     const { resId } = useParams();
-    const [openIndex, setOpenIndex] = useState(0);
+    const [openIndex, setOpenIndex] = useState();
 
     const resInfo = useRestuarantMenu(resId);
 
@@ -47,7 +47,7 @@ const RestaurantMenu = () => {
         <div className="max-w-200 mx-auto my-8 px-4 font-sans text-gray-800"> {/* res-menu-page-container */}
             <RestaurantMenuHeader name={name} cuisines={cuisines} areaName={areaName} avgRating={avgRating} costForTwoMessage={costForTwoMessage} cloudinaryImageId={cloudinaryImageId} slaString={slaString} />
 
-            <RestaurantMenuAccordian menuAccordions={menuAccordions} openIndex={openIndex} setOpenIndex={setOpenIndex}/>
+            <RestaurantMenuAccordian menuAccordions={menuAccordions} openIndex={openIndex} setOpenIndex={setOpenIndex} />
         </div>
     );
 };

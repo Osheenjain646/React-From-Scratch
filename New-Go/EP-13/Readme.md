@@ -224,4 +224,36 @@ npx jest --init
 
 - Integrated Testing in Integrated Testing folder.
 
--
+- for Fetch Data API call inside the useEffect we have to mock it in a mock fetch function.
+
+<!-- - In jest you can add a command in scripts in package.json as "watch-test" : "jest --watch" to run tests in watch mode which will run tests again and again when the file is changed or modified. -->
+
+<!-- - for creating a mock function we use **global.fetch = jest.fn(() => {function work});** to it call anywhere in test file and use it. -->
+
+- to make in vitest we use the **vi.fn()** and other as same.
+
+- as we are making state variable for storing the data from api call in react component for that we have to wrap the render component inside the act() method to avoid the warning.
+
+- to use this act function we have to make our test.s callback fn to be async as act() method is async and returns a promise.
+
+- so we write
+
+```js
+test("description" , async() => {
+  await act(async() => render(<Body />));
+})
+```
+
+- if you can't find the method to find something in the component you can find it by using the **getByTestId** and by providing a testid as an attribute to the component part in their attribute as **data-testid = "name-of-id-to-find"**.
+
+- to run a specific task before all test case you can use **beforeAll(() => {task});** before all the test cases for that block or for that describe part in any file before all test cases you have to write it so that it can run before all test cases.
+
+- similar to this we have **beforeEach(() => {task});** that will run before each test case in that filee or describe block.
+
+- similarly we also have **afterAll(() => {task});** and **afterEach(() => {task});** also.
+
+- these will help to do some cleanUps.In contact.test.jsx.
+
+- you can use multiple componets to test your logic flow in the test cases.
+
+## **Thank You**

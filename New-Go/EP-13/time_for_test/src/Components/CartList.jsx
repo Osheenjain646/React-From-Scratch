@@ -17,7 +17,7 @@ const CartList = ({ items }) => {
                     const ratingCount = info?.ratings?.aggregatedRating?.ratingCountV2;
 
                     return (
-                        <li key={info?.id} className="py-6 flex justify-between items-start gap-6">
+                        <li data-testid="cart-item" key={info?.id} className="py-6 flex justify-between items-start gap-6">
                             <div className="flex-1 pr-2">
                                 <div className="mb-1.5 flex items-center">
                                     <span className={`w-4 h-4 border-2 rounded-sm flex items-center justify-center ${isVeg ? "border-emerald-600" : "border-rose-600"}`}>
